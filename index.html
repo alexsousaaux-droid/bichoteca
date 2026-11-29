@@ -8,8 +8,20 @@
       content="7 Vidas no Prato: 120 receitas caseiras para complementar a alimentação, favorecer a hidratação e cuidar do bem-estar do seu gato."
     />
     <title>7 Vidas no Prato — Alimentação e Bem-Estar Felino</title>
-    <link rel="preload" href="./fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="./fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="./fonts/outfit-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="./fonts/plus-jakarta-sans-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link
       rel="preload"
       as="image"
@@ -20,35 +32,41 @@
     />
     <style>
       @font-face {
-        font-family: 'Outfit';
+        font-family: "Outfit";
         font-style: normal;
         font-weight: 600 800;
         font-display: swap;
-        src: url('./fonts/outfit-latin.woff2') format('woff2');
-        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        src: url("./fonts/outfit-latin.woff2") format("woff2");
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
       }
       @font-face {
-        font-family: 'Plus Jakarta Sans';
+        font-family: "Plus Jakarta Sans";
         font-style: normal;
         font-weight: 400 800;
         font-display: swap;
-        src: url('./fonts/plus-jakarta-sans-latin.woff2') format('woff2');
-        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        src: url("./fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+        unicode-range:
+          U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+          U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+          U+2212, U+2215, U+FEFF, U+FFFD;
       }
       :root {
-        --ink: #292C27;
-        --muted: #52574F;
-        --green: #53664B;
-        --green-hover: #42523B;
-        --green-deep: #323F2D;
-        --accent: #C87952;
-        --accent-soft: #F7ECE5;
-        --surface: #FAF6EE;
-        --pale: #E5E9DF;
-        --line: #CFD6C7;
-        --dark: #252B22;
-        --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
-        --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        --ink: #292c27;
+        --muted: #52574f;
+        --green: #53664b;
+        --green-hover: #42523b;
+        --green-deep: #323f2d;
+        --accent: #c87952;
+        --accent-soft: #f7ece5;
+        --surface: #faf6ee;
+        --pale: #e5e9df;
+        --line: #cfd6c7;
+        --dark: #252b22;
+        --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+        --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
       }
       * {
         box-sizing: border-box;
@@ -113,11 +131,31 @@
       section {
         padding: clamp(56px, 7.5vw, 92px) 0;
       }
+      .topbar {
+        background: #c62828;
+        color: #ffffff;
+        padding: 10px 16px;
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-align: center;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+        box-shadow: 0 2px 8px rgba(198, 40, 40, 0.25);
+      }
+      .topbar span {
+        color: #ffffff;
+        font-weight: 900;
+        text-decoration: underline;
+      }
       .hero {
         padding: clamp(38px, 5.5vw, 68px) 0 clamp(44px, 5.5vw, 68px);
         background:
-          radial-gradient(circle at 50% 15%, rgba(200, 121, 82, 0.1) 0%, transparent 55%),
-          linear-gradient(175deg, #FAF6EE 0%, #EFF2E9 100%);
+          radial-gradient(
+            circle at 50% 15%,
+            rgba(200, 121, 82, 0.1) 0%,
+            transparent 55%
+          ),
+          linear-gradient(175deg, #faf6ee 0%, #eff2e9 100%);
         border-bottom: 1px solid var(--line);
         text-align: center;
       }
@@ -137,7 +175,7 @@
         padding: 6px 14px;
         border-radius: 999px;
         background: #ffffffcc;
-        border: 1px solid #DFD5C5;
+        border: 1px solid #dfd5c5;
         color: var(--accent);
       }
       .hero .lead {
@@ -191,7 +229,7 @@
         padding: 17px 32px;
         border: 0;
         border-radius: 12px;
-        background: linear-gradient(180deg, #5F7456 0%, var(--green) 100%);
+        background: linear-gradient(180deg, #5f7456 0%, var(--green) 100%);
         color: #fff;
         font: 800 0.96rem/1.2 var(--font-sans);
         letter-spacing: 0.03em;
@@ -207,7 +245,11 @@
           box-shadow 0.18s ease;
       }
       .cta:hover {
-        background: linear-gradient(180deg, var(--green) 0%, var(--green-hover) 100%);
+        background: linear-gradient(
+          180deg,
+          var(--green) 0%,
+          var(--green-hover) 100%
+        );
         transform: translateY(-2px);
         box-shadow:
           0 16px 28px -8px rgba(83, 102, 75, 0.5),
@@ -389,8 +431,20 @@
         overflow: hidden;
         margin-top: 34px;
         padding: 10px max(20px, calc((100vw - 1060px) / 2)) 24px;
-        mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
-        -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+        mask-image: linear-gradient(
+          90deg,
+          transparent,
+          #000 6%,
+          #000 94%,
+          transparent
+        );
+        -webkit-mask-image: linear-gradient(
+          90deg,
+          transparent,
+          #000 6%,
+          #000 94%,
+          transparent
+        );
       }
       .gallery-track {
         display: flex;
@@ -465,18 +519,21 @@
         padding: 14px 18px;
         border-radius: 12px;
         background: var(--accent-soft);
-        border: 1px solid #E7C8B7;
+        border: 1px solid #e7c8b7;
         color: var(--ink);
         font-size: 0.94rem;
         font-weight: 600;
       }
       .dark {
-        background:
-          radial-gradient(circle at 50% 0%, #384333 0%, var(--dark) 70%);
-        color: #FAF6EE;
+        background: radial-gradient(
+          circle at 50% 0%,
+          #384333 0%,
+          var(--dark) 70%
+        );
+        color: #faf6ee;
       }
       .dark .eyebrow {
-        color: #E29B76;
+        color: #e29b76;
       }
       .offer {
         position: relative;
@@ -547,7 +604,11 @@
         padding: 22px 26px;
         border: 1px solid var(--line);
         border-radius: 16px;
-        background: linear-gradient(135deg, var(--surface) 0%, var(--pale) 100%);
+        background: linear-gradient(
+          135deg,
+          var(--surface) 0%,
+          var(--pale) 100%
+        );
         color: var(--ink);
         display: flex;
         align-items: center;
@@ -585,6 +646,10 @@
         text-transform: uppercase;
         letter-spacing: 0.08em;
         color: var(--muted);
+      }
+      .offer-price-old {
+        text-decoration: line-through;
+        opacity: 0.85;
       }
       .offer-price {
         margin: 0;
@@ -743,21 +808,87 @@
         }
       }
     </style>
+
+    <!-- Meta Pixel Code -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js",
+      );
+      fbq("init", "1464697588967939");
+      fbq("track", "PageView");
+    </script>
+    <noscript
+      ><img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=1464697588967939&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <script
+      src="https://cashflow.mentoriaprocesso.com/t/p.js?w=42867f41-2169-42b1-be0a-e61131f50773&o=33a5cd72-b919-480e-87ef-3fffbc0c091d"
+      data-offer="33a5cd72-b919-480e-87ef-3fffbc0c091d"
+      data-nowprocket
+      data-no-minify="1"
+      data-no-optimize="1"
+      data-cfasync="false"
+      async
+    ></script>
+
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] =
+          c[a] ||
+          function () {
+            (c[a].q = c[a].q || []).push(arguments);
+          };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "zlg83q018a");
+    </script>
   </head>
   <body>
+    <div class="topbar">
+      Desconto Aplicado. Válido até hoje, <span id="promo-date"></span>!
+    </div>
     <main>
       <!-- SECÇÃO 01 — PRIMEIRA DOBRA -->
       <section class="hero">
         <div class="wrap">
-         
           <h1>Quer ter o seu gato ao seu lado durante muitos anos?</h1>
-          <p class="lead">
-            O cuidado para isso começa no prato dele.
-          </p>
-          
+          <p class="lead">O cuidado para isso começa no prato dele.</p>
+
           <img
             src="assets/mockup-660.webp"
-            srcset="assets/mockup-360.webp 360w, assets/mockup-660.webp 660w, assets/mockup.webp 1254w"
+            srcset="
+              assets/mockup-360.webp  360w,
+              assets/mockup-660.webp  660w,
+              assets/mockup.webp     1254w
+            "
             sizes="(max-width: 700px) calc(100vw - 40px), 380px"
             alt="Mockup do guia digital 7 Vidas no Prato com 120 receitas caseiras para gatos"
             width="380"
@@ -765,11 +896,11 @@
             fetchpriority="high"
             decoding="async"
           />
-           <p class="lead">
-            Tenha mais de 120 receitas caseiras para complementar a alimentação, favorecer a
-            hidratação e cuidar do bem-estar do seu gato.
+          <p class="lead">
+            Tenha mais de 120 receitas caseiras para complementar a alimentação,
+            favorecer a hidratação e cuidar do bem-estar do seu gato.
           </p>
-          <br>
+          <br />
           <a class="cta" href="#oferta">QUERO CONHECER AS RECEITAS</a>
         </div>
       </section>
@@ -778,7 +909,10 @@
       <section>
         <div class="wrap split">
           <div>
-            <h2>Quer cuidar melhor do seu gato, mas tem receio de dar os alimentos errados?</h2>
+            <h2>
+              Quer cuidar melhor do seu gato, mas tem receio de dar os alimentos
+              errados?
+            </h2>
             <p>
               Nem tudo o que temos na cozinha é adequado para os gatos. E,
               quando queremos oferecer algo diferente, surgem as dúvidas:
@@ -811,8 +945,8 @@
             </p>
             <p>
               Um material criado para quem deseja cuidar da alimentação do seu
-              gato, mas não quer passar horas procurando receitas espalhadas pela
-              internet.
+              gato, mas não quer passar horas procurando receitas espalhadas
+              pela internet.
             </p>
             <p>
               Abra o guia, escolha uma receita e acompanhe cada etapa do
@@ -823,110 +957,133 @@
               <li>Sem instruções confusas.</li>
               <li>Sem necessidade de experiência na cozinha.</li>
             </ul>
-         
-        </div>
+          </div>
         </div>
       </section>
-
 
       <!-- SECÇÃO 05 — DEMONSTRAÇÃO DO MATERIAL -->
       <section class="soft">
         <div class="wrap center">
           <h2>Veja o que você vai poder preparar para o seu gato.</h2>
-        <div class="gallery" aria-label="Páginas originais de 7 Vidas no Prato">
-          <div class="gallery-track">
-            <img
-              src="assets/1-360.webp"
-              srcset="assets/1-360.webp 360w, assets/1-600.webp 600w"
-              sizes="(max-width: 720px) 220px, 285px"
-              alt="Página de receita ilustrada do guia 7 Vidas no Prato (1)"
-              width="285"
-              height="403"
-              loading="lazy"
-              decoding="async"
-            />
-            <img
-              src="assets/2-360.webp"
-              srcset="assets/2-360.webp 360w, assets/2-600.webp 600w"
-              sizes="(max-width: 720px) 220px, 285px"
-              alt="Página de receita ilustrada do guia 7 Vidas no Prato (2)"
-              width="285"
-              height="380"
-              loading="lazy"
-              decoding="async"
-            />
-            <img
-              src="assets/3-360.webp"
-              srcset="assets/3-360.webp 360w, assets/3-600.webp 600w"
-              sizes="(max-width: 720px) 220px, 285px"
-              alt="Página de receita ilustrada do guia 7 Vidas no Prato (3)"
-              width="285"
-              height="380"
-              loading="lazy"
-              decoding="async"
-            />
-            <img
-              src="assets/4-360.webp"
-              srcset="assets/4-360.webp 360w, assets/4-600.webp 600w"
-              sizes="(max-width: 720px) 220px, 285px"
-              alt="Página de receita ilustrada do guia 7 Vidas no Prato (4)"
-              width="285"
-              height="380"
-              loading="lazy"
-              decoding="async"
-            />
-            <img
-              src="assets/5-360.webp"
-              srcset="assets/5-360.webp 360w, assets/5-600.webp 600w"
-              sizes="(max-width: 720px) 220px, 285px"
-              alt="Página de receita ilustrada do guia 7 Vidas no Prato (5)"
-              width="285"
-              height="380"
-              loading="lazy"
-              decoding="async"
-            />
-            <img src="assets/1-360.webp" srcset="assets/1-360.webp 360w, assets/1-600.webp 600w" sizes="(max-width: 720px) 220px, 285px" alt="" aria-hidden="true" width="285" height="403" loading="lazy" decoding="async" />
-            <img src="assets/2-360.webp" srcset="assets/2-360.webp 360w, assets/2-600.webp 600w" sizes="(max-width: 720px) 220px, 285px" alt="" aria-hidden="true" width="285" height="380" loading="lazy" decoding="async" />
-            <img src="assets/3-360.webp" srcset="assets/3-360.webp 360w, assets/3-600.webp 600w" sizes="(max-width: 720px) 220px, 285px" alt="" aria-hidden="true" width="285" height="380" loading="lazy" decoding="async" />
-            <img src="assets/4-360.webp" srcset="assets/4-360.webp 360w, assets/4-600.webp 600w" sizes="(max-width: 720px) 220px, 285px" alt="" aria-hidden="true" width="285" height="380" loading="lazy" decoding="async" />
-            <img src="assets/5-360.webp" srcset="assets/5-360.webp 360w, assets/5-600.webp 600w" sizes="(max-width: 720px) 220px, 285px" alt="" aria-hidden="true" width="285" height="380" loading="lazy" decoding="async" />
+          <div
+            class="gallery"
+            aria-label="Páginas originais de 7 Vidas no Prato"
+          >
+            <div class="gallery-track">
+              <img
+                src="assets/1-360.webp"
+                srcset="assets/1-360.webp 360w, assets/1-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt="Página de receita ilustrada do guia 7 Vidas no Prato (1)"
+                width="285"
+                height="403"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/2-360.webp"
+                srcset="assets/2-360.webp 360w, assets/2-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt="Página de receita ilustrada do guia 7 Vidas no Prato (2)"
+                width="285"
+                height="380"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/3-360.webp"
+                srcset="assets/3-360.webp 360w, assets/3-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt="Página de receita ilustrada do guia 7 Vidas no Prato (3)"
+                width="285"
+                height="380"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/4-360.webp"
+                srcset="assets/4-360.webp 360w, assets/4-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt="Página de receita ilustrada do guia 7 Vidas no Prato (4)"
+                width="285"
+                height="380"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/5-360.webp"
+                srcset="assets/5-360.webp 360w, assets/5-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt="Página de receita ilustrada do guia 7 Vidas no Prato (5)"
+                width="285"
+                height="380"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/1-360.webp"
+                srcset="assets/1-360.webp 360w, assets/1-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt=""
+                aria-hidden="true"
+                width="285"
+                height="403"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/2-360.webp"
+                srcset="assets/2-360.webp 360w, assets/2-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt=""
+                aria-hidden="true"
+                width="285"
+                height="380"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/3-360.webp"
+                srcset="assets/3-360.webp 360w, assets/3-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt=""
+                aria-hidden="true"
+                width="285"
+                height="380"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/4-360.webp"
+                srcset="assets/4-360.webp 360w, assets/4-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt=""
+                aria-hidden="true"
+                width="285"
+                height="380"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="assets/5-360.webp"
+                srcset="assets/5-360.webp 360w, assets/5-600.webp 600w"
+                sizes="(max-width: 720px) 220px, 285px"
+                alt=""
+                aria-hidden="true"
+                width="285"
+                height="380"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
           </div>
-        </div>
-          <div style="margin-top: 30px;">
+          <div style="margin-top: 30px">
             <a class="cta" href="#oferta">QUERO TER ACESSO ÀS RECEITAS</a>
           </div>
         </div>
       </section>
 
-
-      <!-- SECÇÃO 08 — QUEBRA DE OBJEÇÕES -->
-      <section>
-        <div class="wrap narrow">
-          <h2>Você não precisa mudar completamente a alimentação do seu gato.</h2>
-          <p style="color: var(--muted);">
-            O 7 Vidas no Prato foi pensado para quem quer começar com pequenos
-            cuidados.
-          </p>
-          <ul class="list">
-            <li>Não precisa abandonar a ração habitual.</li>
-            <li>Não precisa comprar ingredientes difíceis de encontrar.</li>
-            <li>Não precisa preparar todas as receitas de uma só vez.</li>
-          </ul>
-          <p style="margin-top: 1.5rem; color: var(--muted);">
-            Você pode começar com uma receita simples, observar a aceitação do
-            seu gato e descobrir gradualmente as suas preferências.
-          </p>
-          <p style="font-weight: 700;">
-            O objetivo é complementar a alimentação, respeitando as necessidades
-            individuais do animal.
-          </p>
-        </div>
-      </section>
-
-
-
-
-
+     
       <!-- SECÇÃO 09 — BÔNUS -->
       <section class="soft" id="bonus">
         <div class="wrap center">
@@ -943,9 +1100,10 @@
               />
               <h3>O Que o Seu Gato Não Lhe Diz</h3>
               <p>
-                Aprenda a interpretar os pequenos sinais que o seu gato transmite
-                todos os dias. Descubra o que as suas expressões, comportamentos e
-                alterações na rotina podem revelar sobre o seu bem-estar.
+                Aprenda a interpretar os pequenos sinais que o seu gato
+                transmite todos os dias. Descubra o que as suas expressões,
+                comportamentos e alterações na rotina podem revelar sobre o seu
+                bem-estar.
               </p>
               <p class="bonus-price">
                 <span class="bonus-price-old">R$ 14,90</span>
@@ -962,9 +1120,10 @@
               />
               <h3>Cada Gota Conta</h3>
               <p>
-                Descubra estratégias simples e práticas para incentivar o seu gato
-                a beber mais água e incluir mais umidade na sua alimentação.
-                Pequenos cuidados que fazem a diferença na rotina diária.
+                Descubra estratégias simples e práticas para incentivar o seu
+                gato a beber mais água e incluir mais umidade na sua
+                alimentação. Pequenos cuidados que fazem a diferença na rotina
+                diária.
               </p>
               <p class="bonus-price">
                 <span class="bonus-price-old">R$ 12,90</span>
@@ -983,8 +1142,8 @@
               <p>
                 Você sabia que alguns alimentos, plantas e produtos que tem em
                 casa podem representar um perigo para o seu gato? Aprenda a
-                identificar riscos escondidos e a tornar o ambiente doméstico mais
-                seguro.
+                identificar riscos escondidos e a tornar o ambiente doméstico
+                mais seguro.
               </p>
               <p class="bonus-price">
                 <span class="bonus-price-old">R$ 16,90</span>
@@ -1001,7 +1160,9 @@
           <p class="eyebrow">7 Vidas no Prato</p>
           <h2>Tudo o que você precisa para começar, em um único guia.</h2>
           <div class="offer">
-            <p class="offer-subtitle">120 receitas caseiras para gatos + BÔNUS</p>
+            <p class="offer-subtitle">
+              120 receitas caseiras para gatos + BÔNUS
+            </p>
             <img
               src="assets/oferta.webp"
               alt="Visualização completa do guia 7 Vidas no Prato e bônus"
@@ -1019,30 +1180,29 @@
               <li>Envio por e-mail e WhatsApp.</li>
               <li>Garantia incondicional de 15 dias.</li>
               <li class="bonus-item">
-                <span class="bonus-icon" aria-hidden="true">🎁</span>Bônus 1: O Que o Seu Gato Não Lhe Diz.
+                <span class="bonus-icon" aria-hidden="true">🎁</span>Bônus 1: O
+                Que o Seu Gato Não Lhe Diz.
               </li>
               <li class="bonus-item">
-                <span class="bonus-icon" aria-hidden="true">🎁</span>Bônus 2: Cada Gota Conta.
+                <span class="bonus-icon" aria-hidden="true">🎁</span>Bônus 2:
+                Cada Gota Conta.
               </li>
               <li class="bonus-item">
-                <span class="bonus-icon" aria-hidden="true">🎁</span>Bônus 3: Perigos Invisíveis.
+                <span class="bonus-icon" aria-hidden="true">🎁</span>Bônus 3:
+                Perigos Invisíveis.
               </li>
             </ul>
-            <p class="offer-price-label">Apenas</p>
+            <p class="offer-price-label">
+              De <span class="offer-price-old">R$ 97,00</span> por apenas
+            </p>
             <p class="offer-price">R$ 19,90</p>
             <p class="offer-currency">
-              Pagamento único.<br />
-              Sem mensalidades.<br />
-              Acesso digital imediato.
             </p>
             <a
               class="cta"
               href="https://pay.lowify.com.br/checkout?product_id=kvkAKe"
-              >QUERO O MEU 7 VIDAS NO PRATO</a
+              >QUERO CUIDAR MELHOR DO MEU GATO</a
             >
-            <p class="offer-note">
-              Consulte no celular, tablet ou computador.
-            </p>
           </div>
           <div class="guarantee">
             <div class="guarantee-icon" aria-hidden="true">
@@ -1076,23 +1236,23 @@
       <section class="soft">
         <div class="wrap narrow center">
           <h2>Sete vidas. Um amor infinito.</h2>
-          <p style="color: var(--muted);">
+          <p style="color: var(--muted)">
             O seu gato não sabe quanto custa a comida que você compra para ele.
           </p>
-          <p style="color: var(--muted);">
+          <p style="color: var(--muted)">
             Não sabe quanto tempo você passou procurando a melhor opção.
           </p>
-          <p style="color: var(--muted);">
+          <p style="color: var(--muted)">
             Mas conhece o conforto da sua casa, o carinho das suas mãos e os
             pequenos cuidados que fazem parte dos seus dias.
           </p>
-          <p style="color: var(--muted);">
+          <p style="color: var(--muted)">
             Cuidar dele é uma forma de retribuir tudo o que ele oferece a você.
           </p>
-          <p style="font-weight: 700; color: var(--ink);">
+          <p style="font-weight: 700; color: var(--ink)">
             E esse cuidado também pode começar no prato.
           </p>
-          <div style="margin-top: 28px;">
+          <div style="margin-top: 28px">
             <a class="cta" href="#oferta">QUERO CONHECER AS 120 RECEITAS</a>
           </div>
         </div>
@@ -1105,8 +1265,7 @@
           <details>
             <summary>Como recebo o material?</summary>
             <p>
-              Após a confirmação do pagamento, você receberá as instruções de
-              acesso ao guia digital por e-mail e WhatsApp.
+              Após a confirmação do pagamento, você receberá o acesso do material por e-mail e WhatsApp.
             </p>
           </details>
           <details>
@@ -1140,8 +1299,8 @@
           </details>
           <details>
             <summary>
-              Posso oferecer as receitas a um gato com problemas renais ou outras
-              doenças?
+              Posso oferecer as receitas a um gato com problemas renais ou
+              outras doenças?
             </summary>
             <p>
               Gatos com doenças diagnosticadas ou necessidades nutricionais
@@ -1152,8 +1311,8 @@
           <details>
             <summary>Posso imprimir as receitas?</summary>
             <p>
-              Sim. Você pode imprimir as fichas para facilitar a consulta durante
-              o preparo.
+              Sim. Você pode imprimir as fichas para facilitar a consulta
+              durante o preparo.
             </p>
           </details>
           <details>
@@ -1168,20 +1327,18 @@
       <div class="wrap">
         <p class="footer-brand">7 VIDAS NO PRATO</p>
         <p class="footer-tagline">O cuidado também começa no prato.</p>
-        <p class="footer-disclaimer">
-          Material educativo sobre preparações alimentares complementares para
-          gatos adultos saudáveis. Não substitui aconselhamento
-          médico-veterinário nem uma alimentação completa e equilibrada.
-        </p>
-        <p>Todos os direitos reservados.</p>
-        <nav class="footer-links" aria-label="Links legais">
-          <a href="#termos">Termos de uso</a>
-          <span aria-hidden="true">|</span>
-          <a href="#privacidade">Política de privacidade</a>
-          <span aria-hidden="true">|</span>
-          <a href="#contato">Contato</a>
-        </nav>
+        <p>© 2026 7 Vidas no Prato. Todos os direitos reservados.</p>
       </div>
     </footer>
+    <script>
+      const promoDateSpan = document.getElementById("promo-date");
+      if (promoDateSpan) {
+        promoDateSpan.textContent = new Date().toLocaleDateString("pt-BR", {
+          day: "2-digit",
+          month: "2-digit",
+          year: "numeric",
+        });
+      }
+    </script>
   </body>
 </html>
